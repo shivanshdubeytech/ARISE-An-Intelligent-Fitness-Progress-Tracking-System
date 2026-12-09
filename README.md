@@ -1,4 +1,4 @@
-# ARISE — Personal Fitness and Workout Tracking System
+# ARISE:- Personal Fitness and Workout Tracking System
 
 A clean, layered, console-based Core Java (JDK 17+) application for tracking personal fitness profiles, workout sessions, BMI, calorie expenditure, and weekly fitness goals in memory.
 
